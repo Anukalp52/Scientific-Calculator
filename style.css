@@ -1,0 +1,102 @@
+.calculator {
+    max-width: 530px;
+    background-color: rgb(11, 11, 10);
+    padding: 20px;
+    border-radius: 10px;
+    margin: 10px auto;
+    }
+    #microphone{
+        height: 30px;
+        width: 30px;
+        float: right;
+        background-image: url(mic.png);
+        background-size: 100% 100%;
+        border-radius:10%;
+        padding: 4px 10px 8px 4px;
+        margin: 26px 470px 10px 2px;
+    }
+    .record{
+        animation: microphone-animation 1.5s infinite;
+    }
+    @keyframes microphone-animation {
+     0%{
+        transform:scale(0.9)
+     }  
+     70%{
+        transform: scale(1);
+        box-shadow: 0 0 0 10px rgba(red, green, blue, alpha);
+     } 
+     100%{
+        transform: scale(0.9);
+        box-shadow: 0 0 0 0 rgba(red, green, blue, alpha);
+     } 
+    }
+    input[type=text] {
+        font-size: 45px;
+        width: 450px;
+        height: 25px;
+        border-radius: 10px;
+        border: 0px;
+        background-color: #5fc7b6;
+        color: #131212;
+        padding: 15px 6px 9px 7px;
+        margin: 3px 0px 40px 6px;
+    
+    }
+     
+    .calc-buttons {
+        display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    
+    }
+    .button {
+       margin: 3px;
+    width: 63px;
+    border: none;
+    height: 25px;
+    border-radius: 4px;
+    color: #000000;
+    cursor: pointer;
+    }
+    button:hover {
+      background-color: hsla(180, 22%, 96%, 0.3);
+      transition: .2s;
+    }
+    .functions-one {
+        width: 210px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+    }
+    
+    .functions-two {
+    width: 280px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+    .triggers {
+        background-color: #fbf9f6;
+    }
+    .numbers {
+        background-color: #fbfafa;
+    }
+    .basic-stuff {
+        background-color: #f2f2f1;
+    }
+    
+    .complex-stuff {
+        background-color: #f5f8f8;
+    }
+    .box{
+        background-color: #ebf4f4;
+        max-width: 40px;
+        margin: 0px;
+        padding: 0px;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column-reverse;
+
+    }
+    
